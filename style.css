@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle at top left,#7a20e8,#650583),
+    radial-gradient(circle at bottom right,#6a0cdd,#a70b9a);
+
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:600px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,0.25);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+    animation: float 4s ease-in-out infinite;
+}
+
+h1{
+    font-size:70px;
+    margin-bottom:20px;
+    font-weight:800;
+}
+
+#display{
+    font-size:55px;
+    font-weight:bold;
+
+    margin-bottom:30px;
+
+    text-shadow:none;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+
+    margin-bottom:30px;
+}
+
+button{
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+
+    padding:15px 25px;
+    border-radius:12px;
+    font-size:1.05rem;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+    text-shadow:0 1px 2px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:translateY(-3px) scale(1.05);
+}
+
+#start{
+    background:#247241;
+}
+
+#pause{
+    background:#b59207;
+}
+
+#reset{
+    background:#b35866;
+}
+
+#lap{
+    background:#4071ad;
+}
+
+#laps{
+    list-style:none;
+    max-height:250px;
+    overflow-y:auto;
+}
+
+#laps li{
+    margin:10px 0;
+
+    padding:15px;
+
+    background:rgba(255,255,255,0.1);
+
+    border-radius:12px;
+}
+.lap-heading{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: white;
+    text-align: center;
+}
+
+@media(max-width:600px){
+
+    #display{
+        font-size:3rem;
+    }
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    button{
+        width:100%;
+    }
+}
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
